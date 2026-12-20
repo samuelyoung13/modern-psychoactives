@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "org.example.lsdtrip.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"TripCameraMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
