@@ -1,0 +1,20 @@
+{
+  "item.psychoactives.lsd_tab": "LSD Blotter",
+  "item.psychoactives.lsd_tab.desc": "A tiny square with a very strange aftertaste",
+  "item.psychoactives.magic_mushrooms": "Magic Mushrooms",
+  "item.psychoactives.nictotine": "Cigarette",
+  "item.psychoactives.mdma": "MDMA",
+  "item.psychoactives.meth": "Meth",
+  "item.psychoactives.cocaine": "Cocaine",
+  "item.psychoactives.ketamine": "Ketamine",
+  "item.psychoactives.nitrous_oxide": "Nitrous Oxide",
+  "item.psychoactives.narcan": "Narcan",
+  "effect.psychoactives.high": "High",
+  "effect.psychoactives.lsd_trip": "LSD Trip",
+  "effect.psychoactives.mushroom_trip": "Mushroom Trip",
+  "effect.psychoactives.meth_rush": "Meth Rush",
+  "effect.psychoactives.cocaine_rush": "Cocaine Rush",
+  "effect.psychoactives.ketamine_dissociation": "Ketamine Dissociation",
+  "effect.psychoactives.nitrous_rush": "Nitrous Rush",
+  "itemGroup.psychoactives.psychedelic_visuals": "Modern Psychoactives"
+}
