@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+
+[[mods]]
+modId="tripapi"
+version="1.1.0"
+displayName="TripAPI"
+authors="Samuel Young"
+description='''A library for registering trip overlays, camera modifiers, and creative tab filters.'''
+
+[[dependencies.tripapi]]
+modId="forge"
+mandatory=true
+versionRange="[66,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tripapi]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
