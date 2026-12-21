@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="psychoactives"
-version="1.0.0"
+version="1.2.0"
 displayName="Modern Psychoactives"
 authors="Samuel Young"
 description='''Adds multiple drugs based off of real life chemicals.'''
@@ -20,5 +20,12 @@ side="BOTH"
 modId="minecraft"
 mandatory=true
 versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.psychoactives]]
+modId="tripapi"
+mandatory=true
+versionRange="[1.1.0,)"
 ordering="NONE"
 side="BOTH"

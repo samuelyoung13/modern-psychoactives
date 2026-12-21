@@ -1,4 +1,4 @@
-package org.example.lsdtrip;
+package com.example.psychoactives;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.effect.MobEffect;

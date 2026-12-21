@@ -1,4 +1,4 @@
-package org.example.lsdtrip;
+package com.example.psychoactives;
 
 import java.util.List;
 import net.minecraft.core.Holder;
@@ -28,6 +28,10 @@ public final class NarcanItem extends Item {
     }
 
     private static void clearDrugEffects(Player player) {
+        if (ModConfigs.COMMON.narcanClearsVanillaEffects.get()) {
+            player.removeAllEffects();
+            return;
+        }
         for (RegistryObject<MobEffect> effect : List.of(
                 ModEffects.HIGH,
                 ModEffects.LSD_TRIP,

@@ -1,4 +1,4 @@
-package org.example.lsdtrip;
+package com.example.psychoactives;
 
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -52,7 +52,10 @@ public final class CigaretteItem extends Item {
     @Override
     public boolean releaseUsing(ItemStack itemStack, Level level, LivingEntity entity, int remainingTime) {
         if (!level.isClientSide() && entity instanceof Player player) {
-            player.hurt(player.damageSources().generic(), 1.0F);
+            float damage = ModConfigs.COMMON.cigaretteReleaseDamage.get().floatValue();
+            if (damage > 0.0F) {
+                player.hurt(player.damageSources().generic(), damage);
+            }
             return true;
         }
         return false;
